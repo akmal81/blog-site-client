@@ -34,3 +34,74 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+
+#### dark Mode installation
+    --npm install next-themes
+    --create provider=>ThemeProvider.tsx
+    --warp the app=>layout.tsx with ThemeProvider.tsx
+    -- HydrationWarning
+    -- toggle button
+        crate component=>layout=>ModeToggle.tsx
+        add dropdown menu => npx shadcn@latest add dropdown-menu
+
+#### Understanding loading.js and error.js files
+    --about=> loading.tsx and error.tsx
+    --loading
+     -- create AboutLoading() function in loading.tsx
+     -- in AboutPage add a promis callback with settimeout function
+
+    --error
+        -- about=> error.tsx
+    (note: if use useeffect hook componenet in next must user "use client")
+
+#### Hierarchy of loading.js, error.js and behavior of loading.js in production build
+
+--<layout>
+    <ErrorBoundary>
+        <suspence fallback{loading}>
+            <page.tsx>
+        </suspence>
+    </ErrorBoundary>
+--</layout>
+
+-- rendaring & build
+
+#### Understanding the difference between static and dynamic builds
+○  (Static)  prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+#### Lets talk about "use client"
+
+--what is "use client" does?
+-- when to use "use client"
+    --  react hook (usestate, useEffect)
+    -- onClick
+    -- onSubmit
+
+    ### App Router
+        --> server component
+        |
+        |
+        -->"use client" => client component
+
+        try to keep hierar order in serve site and lower oreder componenet in use client if needed
+
+
+#### Exploring the current implementation limitation for multiple layout
+install sidebar  from shadcn
+route 
+
+#### 07-Implementing multiple layout using Route Groups
+
+(routeGroup)
+
+#### 08 Understanding the parallel route using an example
+
+
+#### 09 Understanding the parallel route using an example
+parallel route
+default.js file
+partial rendaring
