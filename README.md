@@ -105,3 +105,20 @@ route
 parallel route
 default.js file
 partial rendaring
+
+module
+
+
+module 33
+
+create service => user.service.ts 
+create .env
+crate env.ts 
+ZOD
+proxy.ts
+
+
+
+//* No Dynamic and No { cache: no-store } : SSG -> Static Page
+//* { cache: no-store } : SSR -> Dynamic Page
+//* next: { revalidate: 10 } : ISR -> Mix between static and dynamic

@@ -27,7 +27,7 @@ export default function DahsboardPage({
 }) {
 
     const userInfo = {
-        role: "user"
+        role: "admin"
     }
     return (
         <SidebarProvider>
