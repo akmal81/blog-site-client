@@ -110,14 +110,14 @@ module
 
 
 module 33
-
+cookies(); to get cookies from browser
 create service => user.service.ts 
 create .env
 crate env.ts 
+next.config.ts
+T3 OSS NEXT pagkage
 ZOD
-proxy.ts
-
-
+proxy.ts (start first)
 
 //* No Dynamic and No { cache: no-store } : SSG -> Static Page
 //* { cache: no-store } : SSR -> Dynamic Page
