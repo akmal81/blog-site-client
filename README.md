@@ -122,3 +122,6 @@ proxy.ts (start first)
 //* No Dynamic and No { cache: no-store } : SSG -> Static Page
 //* { cache: no-store } : SSR -> Dynamic Page
 //* next: { revalidate: 10 } : ISR -> Mix between static and dynamic
+new URL()
+ //? adding key value pair
+            url.searchParams.append("Key", "value")
